@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Private/runtime artifacts, caches, and generated data bundles
+*.sqlite
+*.sqlite3
+*.db
+*.npz
+*.npy
+*.jsonl
+*.jsonl.gz
+*.parquet
+permits/
+private/
+outputs/
+cache/
+models/
+
+# Temporary test directories (if left behind)
+_test_*/
+rewrite-*/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
